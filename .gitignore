@@ -1,0 +1,15 @@
+# Compilation CubeIDE
+Debug/
+Release/
+*.elf
+*.map
+*.o
+*.d
+*.su
+*.list
+
+# Config de débogage locale (chemins absolus, recréée par CubeIDE)
+*.launch
+
+.metadata/
+.DS_Store
